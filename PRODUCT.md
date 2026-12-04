@@ -34,7 +34,7 @@ An awareness campaign about gambling disorder, authored by students (CTeSP Comun
 
 ## Brand Commitments
 
-- Name: Fora de Jogo. Slogan (report 4.2): "A única jogada certa é pedir ajuda." Call to action: "Fala. Liga 1414." Narrative line: "o jogo que ninguém vê".
+- Name: Fora de Jogo. Slogan: "O Jogo que Ninguém Vê". Subtitle: "A única jogada certa é pedir ajuda." Call to action: "Fala. Liga 1414."
 - Voice (report 4.3): close, direct, no judgement, "tu", short sentences, no betting language, no sensationalism, no humour about the disorder. "Pessoa com perturbação do jogo", never "viciado".
 - Palette from report 4.4 plus user brief: black, white, yellow #FFC400 reserved for attention and action, stone grey secondary text, panels #1E1E1E. Avoid red/green and neon.
 - Type (user confirmed): Poppins (titles) + DM Sans (body). Bebas Neue dropped.
