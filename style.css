@@ -456,15 +456,37 @@ main:focus { outline: none; }
 }
 
 /* ---------- Vídeo (reservado) ---------- */
-.video-reservado {
-  display: grid;
-  align-content: center;
-  gap: 0.5rem;
-  min-height: 12rem;
-  margin-top: 1.5rem;
-  padding: 1.5rem;
-  background: var(--painel);
+.video {
+  margin: 1.5rem 0 0;
+}
+
+.video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #000;
   border-radius: var(--raio);
+}
+
+.transcricao {
+  margin-top: 1rem;
+  border-top: 1px solid var(--linha);
+  border-bottom: 1px solid var(--linha);
+}
+
+.transcricao summary {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding-block: 0.5rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.transcricao__texto {
+  max-width: 65ch;
+  padding-bottom: 1rem;
 }
 
 /* ---------- Dados ---------- */
