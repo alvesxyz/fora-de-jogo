@@ -456,6 +456,12 @@ main:focus { outline: none; }
 }
 
 /* ---------- Vídeo (reservado) ---------- */
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
 .video {
   margin: 1.5rem 0 0;
 }
